@@ -19,14 +19,14 @@
     "nginx:reload": "node scripts/nginx.mjs reload"
   },
   "dependencies": {
-    "vue": "3.5.45"
+    "vue": "3.5.46"
   },
   "devDependencies": {
     "@playwright/test": "1.65.0",
     "@types/node": "22.20.5",
-    "@vitejs/plugin-vue": "6.0.10",
+    "@vitejs/plugin-vue": "6.0.11",
     "typescript": "5.9.3",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vue-tsc": "3.3.14"
   }
 }
